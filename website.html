@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital vs Traditional Learning - South Africa</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #34495e;
+            --accent: #3498db;
+            --bg: #f4f7f6;
+            --text: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background: var(--secondary);
+            padding: 0.5rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            color: var(--primary);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .stat-card {
+            border-left: 4px solid var(--accent);
+            padding: 1rem;
+            background: #eef7fd;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Digital vs Traditional Learning</h1>
+        <p>A Grade 11 CAT Research Project by Muhammad Isa</p>
+    </header>
+
+    <nav>
+        <a href="#intro">Introduction</a>
+        <a href="#findings">Findings</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#conclusion">Conclusion</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- Introduction Section -->
+        <section id="intro">
+            <h2>Introduction & Task Definition</h2>
+            <p>The debate between digital and traditional learning tools has intensified as technology becomes deeply integrated into education. This study investigates the effectiveness of online platforms versus traditional methods for students in South Africa, considering various socio-economic backgrounds.</p>
+            <p><strong>The Core Aim:</strong> To gain insights into the benefits, challenges, and overall efficiency of digital tools for learners in both urban and rural settings.</p>
+        </section>
+
+        <!-- Data Findings Section -->
+        <section id="findings">
+            <h2>Survey Findings</h2>
+            <p>Based on questionnaire responses from Grade 10 to 12 students:</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Tool Frequency</h3>
+                    <p>Traditional tools like printed textbooks and notebooks remain daily staples for the majority of students, while digital tool usage varies based on internet accessibility.</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Overall Preference</h3>
+                    <p>Most students prefer a <strong>Balance of Both</strong>, finding that digital tools provide engagement while traditional tools aid in focus and long-term memory.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Table Section -->
+        <section id="comparison">
+            <h2>Comparing Learning Tools</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Digital Tools (Apps, E-Books)</th>
+                        <th>Traditional Tools (Paper, Pens)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Accessibility</strong></td>
+                        <td>Requires internet & electricity; often higher initial cost.</td>
+                        <td>Highly accessible; does not require power.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Engagement</strong></td>
+                        <td>Interactive, multimedia-rich, and flexible.</td>
+                        <td>Tactile, reduces screen fatigue, fewer distractions.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Retention</strong></td>
+                        <td>Fast access to info; good for quick research.</td>
+                        <td>Handwritten notes are linked to better memorization.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Reliability</strong></td>
+                        <td>Risk of technical failure or battery issues.</td>
+                        <td>High reliability; always available for study.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Conclusion Section -->
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+            <p>While digital tools offer incredible flexibility and interactive content, traditional tools remain essential in the South African context, especially in rural areas where electricity and internet access are inconsistent. A blended approach—utilizing the engagement of digital platforms alongside the reliability of physical textbooks—is recommended for the best educational outcomes.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Grade 11 CAT Project | Muhammad Isa</p>
+    </footer>
+
+</body>
+</html>
